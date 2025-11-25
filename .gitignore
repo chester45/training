@@ -1,0 +1,10 @@
+*.o
+*.elf
+*.map
+Debug/
+Release/
+build/
+*.lst
+*.bin
+*.hex
+*.dep
